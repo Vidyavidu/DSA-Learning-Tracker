@@ -7,8 +7,7 @@
 #Fail, otherwise.
 
 class Solution:
-    def studentGrade(self):
-        marks=int(input("Enter the marks:"))
+    def studentGrade(self, marks):
         if marks>=90:
             print("Grade A")
             print("Explanation: Marks are greater than or equal to 90.")
@@ -27,4 +26,6 @@ class Solution:
 
 
 if __name__ == "__main__":
-    Solution().studentGrade()
+    marks = int(input("Enter the marks:"))
+    Solution().studentGrade(marks)
+
